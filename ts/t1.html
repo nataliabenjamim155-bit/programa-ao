@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Introdução ao CSS</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, #d6e6ff, #f0f7ff);
+            /* fundo estilizado */
+        }
+
+        /* ===== CABEÇALHO ===== */
+        .header {
+            background: #0b3d91;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .header .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .header .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .header .menu a:hover {
+            color: #a8c6ff;
+        }
+
+        /* ===== CONTAINER PRINCIPAL ===== */
+        .container {
+            flex: 1;
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* ===== DIVS / CARDS ===== */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #0b3d91;
+        }
+
+        /* CÓDIGO CSS DENTRO DA DIV */
+        pre {
+            background: #e0ebff;
+            padding: 10px;
+            border-radius: 6px;
+            overflow-x: auto;
+            color: #0b3d91;
+        }
+
+        /* RODAPÉ */
+        .footer {
+            background: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <div class="header">
+        <div class="logo">Aprenda CSS</div>
+        <div class="menu">
+            <a href="t1.html">t1</a>
+            <a href="t2.html">t2</a>
+            <a href="t3.html">t3</a>
+            <a href="t4.html">t4</a>
+            <a href="t5.html">t5</a>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- DIV Introdução -->
+        <div class="card" id="intro">
+            <h2>Introdução ao CSS</h2>
+            <p>
+                CSS (Cascading Style Sheets) é uma linguagem usada para definir o estilo de páginas HTML.
+                Ele permite controlar cores, fontes, espaçamentos, layouts, bordas, sombras e muitos outros aspectos
+                visuais de um site.
+                Com CSS, você pode transformar páginas simples em interfaces modernas e atraentes.
+            </p>
+        </div>
+
+        <!-- DIV Seletores -->
+        <div class="card" id="seletores">
+            <h2>Seletores CSS</h2>
+            <p>
+                Seletores são usados para escolher quais elementos HTML você quer estilizar.
+                Eles podem ser simples, como selecionar todas as tags <code>p</code>, ou mais específicos, como
+                selecionar uma classe ou um id.
+                Exemplos de seletores:
+            </p>
+            <pre>
+p {
+  color: blue;
+}
+
+.menu {
+  background: #0b3d91;
+  color: white;
+}
+
+#header {
+  padding: 15px;
+}
+    </pre>
+        </div>
+
+        <!-- DIV Propriedades -->
+        <div class="card" id="propriedades">
+            <h2>Propriedades CSS</h2>
+            <p>
+                Propriedades definem exatamente como o estilo será aplicado.
+                Alguns exemplos comuns incluem:
+            </p>
+            <pre>
+color: define a cor do texto
+background: define a cor ou imagem de fundo
+padding: define o espaço interno da caixa
+margin: define o espaço externo da caixa
+border: define a borda do elemento
+font-size: define o tamanho da fonte
+    </pre>
+        </div>
+
+        <!-- DIV Exemplos -->
+        <div class="card" id="exemplos">
+            <h2>Exemplos de CSS</h2>
+            <p>
+                Exemplo de como aplicar CSS a um parágrafo:
+            </p>
+            <pre>
+p {
+  color: #0b3d91;
+  background: #d6e6ff;
+  padding: 10px;
+  border-radius: 5px;
+}
+    </pre>
+            <p>
+                Este código deixa o texto azul, com fundo claro, cantos arredondados e espaçamento interno.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- RODAPÉ -->
+    <div class="footer">
+        
+    </div>
+
+</body>
+
+</html>

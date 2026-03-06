@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projecto de Informática - Avançado</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0d47a1, #1976d2);
+            transition: 0.4s;
+        }
+
+        /* MODO ESCURO */
+        body.dark {
+            background: linear-gradient(135deg, #0a192f, #112240);
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: 0.4s;
+        }
+
+        body.dark .container {
+            background: #1e293b;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: #0d47a1;
+        }
+
+        body.dark header h1 {
+            color: #64b5f6;
+        }
+
+        header p {
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        /* MENU */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background: #1565c0;
+            padding: 10px 20px;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #0d47a1;
+            transform: translateY(-3px);
+        }
+
+        /* BOTÃO MODO ESCURO */
+        .toggle {
+            display: block;
+            margin: 10px auto;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 20px;
+            background: #0d47a1;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* SEÇÕES */
+        section {
+            margin-top: 30px;
+        }
+
+        h2 {
+            border-left: 5px solid #1976d2;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* IDENTIFICAÇÃO */
+        .identificacao {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        body.dark .identificacao {
+            background: #334155;
+        }
+
+        /* TRIMESTRES */
+        .trimestres {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .trimestre {
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+            text-align: center;
+            background: #bbdefb;
+            border-radius: 10px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .trimestre:hover {
+            transform: scale(1.05);
+            background: #90caf9;
+        }
+
+        /* TABELA */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background: #1565c0;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        body.dark tr:nth-child(even) {
+            background: #334155;
+        }
+
+        tr:hover {
+            background: #cfe8fc;
+        }
+
+        /* FRASE */
+        .frase {
+            margin-top: 30px;
+            padding: 20px;
+            text-align: center;
+            background: #0d47a1;
+            color: white;
+            border-radius: 10px;
+            font-style: italic;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background: #1565c0;
+            color: white;
+            border-radius: 10px;
+        }
+
+        /* RESPONSIVO */
+        @media(max-width:768px) {
+            .trimestres {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Instituto Médio Comercial de Luanda</h1>
+            <p>Curso: Informática de Gestão</p>
+            <p>Disciplina: Tecnologias de Informação e Comunicação</p>
+            <p>12ª Classe - Noite</p>
+            <p>Ano Lectivo: 2025 - 2026</p>
+        </header>
+
+        <nav>
+            <a href="trimestral/primeiro_trimestre.html">primeiro trimestre</a>
+            <a href="trimestral/segundo_trimestre.html">segundo trimestre</a>
+            <a href="trimestral/terseiro_trimestre.html">terceiro trimestre</a>
+        </nav>
+
+        <button class="toggle" onclick="modoEscuro()">🌙 Alternar Modo Escuro</button>
+
+        <section>
+            <h2>Identificação</h2>
+            <div class="identificacao">
+                Nome do Aluno: Natalía Benjamim<br>
+                Nº: 27<br>
+                Professor: Marcial Mbango
+            </div>
+        </section>
+
+        <section>
+            <h2>Trimestres</h2>
+            <div class="trimestres">
+                <div class="trimestre" onclick="alert('Primeiro Trimestre seleccionado!')">Primeiro Trimestre</div>
+                <div class="trimestre" onclick="alert('Segundo Trimestre seleccionado!')">Segundo Trimestre</div>
+                <div class="trimestre" onclick="alert('Terceiro Trimestre seleccionado!')">Terceiro Trimestre</div>
+            </div>
+        </section>
+
+        <div class="frase">
+            "Acredite em si mesmo. Você é capaz de conquistar tudo aquilo que se dedicar a aprender."
+        </div>
+
+        <footer>
+            Projecto de Informática - CSS 2026
+        </footer>
+
+    </div>
+
+    <script>
+        function modoEscuro() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+
+</html>

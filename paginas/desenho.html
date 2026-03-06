@@ -1,0 +1,164 @@
+</html>
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Desenho CSS - Sol Sorridente</title>
+    <link rel="stylesheet" href="../css/stil.css">
+    <style>
+        /* Container do desenho */
+        .sol-container {
+            width: 300px;
+            height: 300px;
+            position: relative;
+            margin: 50px auto;
+        }
+
+        /* Corpo do sol */
+        .sol {
+            width: 150px;
+            height: 150px;
+            background: yellow;
+            border-radius: 50%;
+            position: absolute;
+            top: 75px;
+            left: 75px;
+            box-shadow: 0 0 0 10px orange;
+        }
+
+        /* Olhos */
+        .olho {
+            width: 20px;
+            height: 20px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            top: 50px;
+        }
+
+        .olho.esquerdo {
+            left: 40px;
+        }
+
+        .olho.direito {
+            right: 40px;
+        }
+
+        /* Boca sorridente */
+        .boca {
+            width: 80px;
+            height: 40px;
+            border-bottom: 5px solid black;
+            border-radius: 0 0 50px 50px;
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Raios do sol */
+        .raio {
+            width: 10px;
+            height: 60px;
+            background: orange;
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform-origin: bottom center;
+        }
+
+        /* Criar vários raios girando ao redor do sol */
+        .raio:nth-child(1) {
+            transform: translateX(-50%) rotate(0deg);
+        }
+
+        .raio:nth-child(2) {
+            transform: translateX(-50%) rotate(30deg);
+        }
+
+        .raio:nth-child(3) {
+            transform: translateX(-50%) rotate(60deg);
+        }
+
+        .raio:nth-child(4) {
+            transform: translateX(-50%) rotate(90deg);
+        }
+
+        .raio:nth-child(5) {
+            transform: translateX(-50%) rotate(120deg);
+        }
+
+        .raio:nth-child(6) {
+            transform: translateX(-50%) rotate(150deg);
+        }
+
+        .raio:nth-child(7) {
+            transform: translateX(-50%) rotate(180deg);
+        }
+
+        .raio:nth-child(8) {
+            transform: translateX(-50%) rotate(210deg);
+        }
+
+        .raio:nth-child(9) {
+            transform: translateX(-50%) rotate(240deg);
+        }
+
+        .raio:nth-child(10) {
+            transform: translateX(-50%) rotate(270deg);
+        }
+
+        .raio:nth-child(11) {
+            transform: translateX(-50%) rotate(300deg);
+        }
+
+        .raio:nth-child(12) {
+            transform: translateX(-50%) rotate(330deg);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>🎨 Desenho CSS - Sol Sorridente</h1>
+    </header>
+
+    <nav>
+        <a href="../ts/t2.html">Início</a>
+        <a href="basico.html">Tema</a>
+        <a href="desenho.html">Desenho</a>
+        <a href="sobra.html">Como foi feito</a>
+    </nav>
+
+    <section>
+        <h2>Exemplo de Desenho com CSS</h2>
+        <div class="sol-container">
+            <!-- Raios -->
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+            <div class="raio"></div>
+
+            <!-- Corpo do sol -->
+            <div class="sol">
+                <!-- Olhos -->
+                <div class="olho esquerdo"></div>
+                <div class="olho direito"></div>
+
+                <!-- Boca -->
+                <div class="boca"></div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

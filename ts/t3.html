@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Modelo de Caixa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            background: #f0f2f5;
+            padding: 40px;
+        }
+
+        /* container */
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* título */
+
+        .titulo {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .titulo h1 {
+            color: #333;
+        }
+
+        /* caixa principal */
+
+        .caixa {
+            background: white;
+            border: 4px solid #2563eb;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* caixas internas */
+
+        .box {
+            background: #e0ecff;
+            border: 3px dashed #2563eb;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        /* exemplo margin */
+
+        .margin {
+            background: #fde68a;
+            border: 3px solid #f59e0b;
+            padding: 20px;
+            margin: 30px;
+            border-radius: 8px;
+        }
+
+        /* exemplo padding */
+
+        .padding {
+            background: #bbf7d0;
+            border: 3px solid #16a34a;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        /* exemplo border */
+
+        .border {
+            background: #fecaca;
+            border: 6px double #dc2626;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        /* rodapé */
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="titulo">
+            <h1>Modelo de Caixa (Box Model)</h1>
+            <p>Exemplo de Margin, Padding e Border</p>
+        </div>
+
+        <div class="caixa">
+
+            <h2>Caixa Principal</h2>
+
+            <div class="box">
+                Esta caixa tem <b>margin</b>, <b>padding</b> e <b>border</b>.
+            </div>
+
+            <div class="margin">
+                Exemplo de <b>Margin</b>: espaço externo da caixa.
+            </div>
+
+            <div class="padding">
+                Exemplo de <b>Padding</b>: espaço interno da caixa.
+            </div>
+
+            <div class="border">
+                Exemplo de <b>Border</b>: borda ao redor da caixa.
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Site exemplo de CSS Box Model
+        </div>
+
+    </div>
+
+</body>
+
+</html>

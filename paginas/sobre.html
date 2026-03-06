@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Formulario - Dados Pessoais / Cartao de Estudante / BI</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="card">
+        <h1>Formulario de Dados Pessoais</h1>
+        <form id="mainforn" autocomplete="on">
+
+            <fieldset>
+                <legend>(1) Dados pessoais</legend>
+                <div class="grid cols-3">
+                    <div>
+                        <label for="nome">Nome completo</label>
+                        <input id="nome" name="nome" type="text" placeholder="Ex: Maria Silva" required>
+                    </div>
+
+                    <div>
+                        <label for="nome_pai">Nome do pai / responsavel</label>
+                        <input id="nome_pai" name="nome_pai" type="text" placeholder="Opcional">
+                    </div>
+
+                    <div>
+                        <label for="nome_mae">Nome da mae / responsavel</label>
+                        <input id="nome_mae" name="nome_mae" type="text" placeholder="Opcional">
+                    </div>
+                </div>
+
+                <div class="grid cols-3">
+                    <div>
+                        <label for="data_nasc">Data de nascimento</label>
+                        <input id="data_nasc" name="data_nasc" type="date" required>
+                    </div>
+
+                    <div>
+                        <label for="nacionalidade">Nacionalidade</label>
+                        <input id="nacionalidade" name="nacionalidade" type="text" placeholder="Ex: Angolana" required>
+                    </div>
+
+                    <div>
+                        <label for="genero">Genero</label>
+                        <select id="genero" name="genero" required>
+                            <option value="">-- seleccionar --</option>
+                            <option>Feminino</option>
+                            <option>Masculino</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid cols-2">
+                    <div>
+                        <label for="telefone">Telefone</label>
+                        <input id="telefone" name="telefone" type="tel" placeholder="+244 9xx xxx xxx">
+                    </div>
+
+                    <div>
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="exemplo@dominio.tld">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="morada">Morada / endereco</label>
+                    <textarea id="morada" name="morada" placeholder="Rua..., Bairro..., Cidade..."></textarea>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>(2) Dados do Cartao de Estudante</legend>
+
+                <div class="grid cols-2">
+                    <div>
+                        <label for="num_estudante">Numero de estudante</label>
+                        <input id="num_estudante" name="num_estudante" type="text"
+                            placeholder="Numero que consta no cartao">
+                    </div>
+
+                    <div>
+                        <label for="curso">Curso / Classe</label>
+                        <input id="curso" name="curso" type="text" placeholder="Ex: Licenciatura em Engenharia">
+                    </div>
+                </div>
+
+                <div class="grid cols-3">
+                    <div>
+                        <label for="faculdade">Instituicao / Escola</label>
+                        <input id="faculdade" name="faculdade" type="text" placeholder="Nome da escola / universidade">
+                    </div>
+                    <div>
+                        <label for="ano_academico">Ano academico / Ano</label>
+                        <input id="ano_academico" name="ano_academico" type="text" placeholder="Ex: 2024/2025">
+                    </div>
+                    <div>
+                        <label for="validade_estudante">Validade do cartao</label>
+                        <input id="validade_estudante" name="validade_estudante" type="date">
+                    </div>
+                </div>
+
+                <div class="grid cols-2">
+                    <div>
+                        <label for="categoria_estudante">Categoria (bolseiro, nao bolseiro...)</label>
+                        <input id="categoria_estudante" name="categoria_estudante" type="text">
+                    </div>
+
+                    <div>
+                        <label for=" foto_estudante">Foto do estudante</label>
+                        <input id="foto_estudante" name="foto_estudante" type="file" accept="image/*">
+                        <div class="sm-note">Formato recomendado: JPG/PNG. Max. 2MB (no servidor voce valida o tamanho).
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>(3) Dados do Bilhete de Identidade (BI)</legend>
+
+                <div class="grid cols-2">
+                    <div>
+                        <label for="bi_num">Numero do BI</label>
+                        <input id="bi_num" name="bi_num" type="text" placeholder="Ex: 1234567890" required>
+                    </div>
+
+                    <div>
+                        <label for="bi_emitente">Emitente / Orgao emissor</label>
+                        <input id="bi_emitente" name="bi_emitente" type="text"
+                            placeholder="Ex: Servico de Identificacao">
+                    </div>
+                </div>
+
+                <div class="grid cols-3">
+                    <div>
+                        <label for="bi_data_emissao">Data de emissao</label>
+                        <input id="bi_data_emissao" name="bi_data_emissao" type="date">
+                    </div>
+
+                    <div>
+                        <label for="bi_validade">Data de validade</label>
+                        <input id="bi_validade" name="bi_validade" type="date">
+                    </div>
+
+                    <div>
+                        <label for="local_emissao">Local de emissao</label>
+                        <input id="local_emissao" name="local_emissao" type="text">
+                    </div>
+                </div>
+
+                <div class="grid cols-2">
+                    <div>
+                        <label for="naturalidade">Naturalidade (Local de nascimento)</label>
+                        <input id="naturalidade" name="naturalidade" type="text">
+                    </div>
+
+                    <div>
+                        <label for="estado_civil">Estado civil</label>
+                        <input id="estado_civil" name="estado_civil" type="text" placeholder="Ex: Solteiro(a)">
+                    </div>
+                </div>
+
+            </fieldset>
+
+            <div class="actions">
+                <button type="submit" class="btn-primary full-width">adicionar a tabela(simular)</button>
+            </div>
+        </form>
+
+        <div style="margin-top:12px;font-size:13px;color:#475569">Dica: este e um formulario front-end. Para
+            armazenamento seguro (e conformidade com protecao de dados) implemente validacao e encriptacao no servidor
+            antes de guardar dados pessoais.</div>
+    </div>
+
+            <script src="../javascript/est.js"></script>
+</body>
+
+</html>

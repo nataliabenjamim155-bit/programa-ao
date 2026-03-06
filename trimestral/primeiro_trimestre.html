@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Responsivo</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+            <div class="menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="trimestres">
+                <h2>links</h2>
+                <div class="links">
+                <a href="../paginas/tarefa1.html">tarefa1</a>
+                <a href="../paginas/sobre.html">Sobre</a>
+                <a href="../paginas/tarefa2e3.html">tarefa2e3</a>
+                <a href="../paginas/tarefa4.html">tarefa4</a>
+                </div>
+            </div>
+    </header>
+
+    <main>
+        <h1 style="text-align:center; margin-top:50px;">Conteúdo do site aqui</h1>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("active");
+        }
+    </script>
+</body>
+</html>
